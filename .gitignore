@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+server/node_modules/
+web/node_modules/
+
+# Environment & Secrets (NEVER commit real secrets)
+.env
+.env.*
+!.env.example
+
+# Persistent Database & Token Secret (NEVER commit live DB or signing keys)
+server/data/
+*.db
+*.db-wal
+*.db-shm
+
+# Runtime User Uploads & Customer Payment Proofs (keep server/uploads/seed/)
+server/uploads/products/*
+server/uploads/collections/*
+server/uploads/proofs/*
+!server/uploads/products/.gitkeep
+!server/uploads/collections/.gitkeep
+!server/uploads/proofs/.gitkeep
+
+# Production Build Artifacts
+web/dist/
+web/dist-store/
+web/dist-admin/
+
+# Logs & OS Files
+*.log
+.DS_Store
+Thumbs.db

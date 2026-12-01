@@ -1,0 +1,14 @@
+{
+  "name": "swag-theory",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SWAG THEORY — Premium Streetwear Storefront & Private Admin Platform",
+  "scripts": {
+    "dev:server": "node --watch server/index.js",
+    "dev:web": "npm --prefix web run dev",
+    "build:store": "npm --prefix web run build:store",
+    "build:admin": "npm --prefix web run build:admin",
+    "build": "npm run build:store && npm run build:admin",
+    "start": "node server/index.js"
+  }
+}
